@@ -1,0 +1,31 @@
+LICENSE — OWNER CONFIRMATION PENDING (RECOMMENDATION: MIT)
+==========================================================
+
+This repository contains documentation and example code for integrating
+with the XZSX AI platform (https://xzsx.vv666.ai). The platform itself,
+the XZSX AI name and logo, and the underlying third-party models are NOT
+covered by any license in this repository.
+
+Recommended license (to be confirmed by the repository owner before
+publication):
+
+- MIT License for the example code and documentation in this repository.
+  MIT is short, permissive, widely understood, and encourages developers
+  to copy the examples into their own projects with attribution.
+- Alternative: Apache License 2.0, if an explicit patent grant and
+  contributor terms are preferred.
+- Optional addition: CC BY 4.0 for documentation, if the owner wants
+  documentation reuse governed separately from code.
+
+Until the owner confirms the choice and this file is replaced with the
+official license text (with the correct copyright holder and year):
+
+- No license grant should be assumed beyond what this file states.
+- No permission to copy, modify, or redistribute is granted or implied
+  by this placeholder.
+- Third-party names mentioned in the documentation (OpenAI, Anthropic,
+  Claude, Gemini, LiteLLM, Cherry Studio, CC Switch, Dify, etc.) belong
+  to their respective owners.
+
+Publication gate: do not publish the repository with this placeholder
+still in place. See PUBLISH-CHECKLIST.md.
