@@ -83,3 +83,10 @@ Copy exact model IDs from the [model catalog](https://xzsx.vv666.ai/api/pricing)
 - **Register / website:** https://xzsx.vv666.ai
 - **Model catalog & prices:** https://xzsx.vv666.ai/api/pricing
 - **API base URL:** `https://xzsx.vv666.ai/v1`
+
+## 🎬 Demo: AI Manju (Animated Comic Drama) — English Video
+
+Watch a short English-language AI manju demo made with video models available through XZSX AI
+
+▶️ [Watch / download the manju English demo video](assets/manju-english-final.mp4)
+
