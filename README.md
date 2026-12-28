@@ -8,9 +8,9 @@
 
 | | |
 |---|---|
-| **Register & start (free)** | **[👉 https://xzsx.vv666.ai](https://xzsx.vv666.ai)** — register once, top up one balance, create one API key |
-| **Model catalog & prices** | **[👉 https://xzsx.vv666.ai/api/pricing](https://xzsx.vv666.ai/api/pricing)** — browse all 220 models, brands, categories and prices before you spend anything |
-| **API base URL** | `https://xzsx.vv666.ai/v1` |
+| **Register & start (free)** | **[👉 https://xzsx.vv666.ai](https://xzsx.vv666.ai/?utm_source=github&utm_medium=readme&utm_campaign=four_jobs_20261227)** — register once, top up one balance, create one API key |
+| **Model catalog & prices** | **[👉 https://xzsx.vv666.ai/api/pricing](https://xzsx.vv666.ai/api/pricing?utm_source=github&utm_medium=readme&utm_campaign=four_jobs_20261227)** — browse all 220 models, brands, categories and prices before you spend anything |
+| **API base URL** | `https://api.vv666.ai/v1` |
 
 Registration is free. Small top-ups are supported, and usage is deducted from your unified balance per request — across chat, image, video and audio models alike. Pay as you go; no separate subscription per vendor.
 
@@ -60,7 +60,7 @@ Prices and availability change over time — always check the catalog for the cu
 The API is OpenAI-compatible. Point your existing OpenAI client at the base URL, use your XZSX API key, and pick a model by ID:
 
 ```bash
-curl https://xzsx.vv666.ai/v1/chat/completions \
+curl https://api.vv666.ai/v1/chat/completions \
   -H "Authorization: Bearer YOUR_XZSX_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -82,7 +82,7 @@ Copy exact model IDs from the [model catalog](https://xzsx.vv666.ai/api/pricing)
 
 - **Register / website:** https://xzsx.vv666.ai
 - **Model catalog & prices:** https://xzsx.vv666.ai/api/pricing
-- **API base URL:** `https://xzsx.vv666.ai/v1`
+- **API base URL:** `https://api.vv666.ai/v1`
 
 ## 🎬 Demo: AI Manju (Animated Comic Drama) — English Video
 
