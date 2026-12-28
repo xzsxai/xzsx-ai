@@ -105,3 +105,18 @@ The idea is simple: start from one clear product photo, keep the product recogni
 4. **Review claims like an advertiser.** Do not state temperature-retention hours, leak-proof performance, materials or prices unless the product specification supports them. This chapter makes no claim about generation time, cost, model used or conversion results.
 
 <table><thead><tr><th>Stage</th><th>Input material</th><th>Tool</th><th>Output material</th></tr></thead><tbody><tr><td>1. Lock the product identity</td><td>One product photo + brand colors</td><td>Image model (gpt-image-2)</td><td>Consistent lifestyle hero still</td></tr><tr><td>2. Storyboard the story</td><td>Product brief + target audience</td><td>Chat model</td><td>Shot list + ad script</td></tr><tr><td>3. Generate motion and voice</td><td>Hero still + script</td><td>Image-to-video (veo-3-1) + speech (speech-2-8-hd)</td><td>Product clip + voiceover track</td></tr><tr><td>4. Review claims</td><td>Clip + voiceover + product claims</td><td>Human review + captions/cover</td><td><a href="https://youtube.com/shorts/0iI7BQmaDus">Published YouTube Short</a></td></tr></tbody></table> Browse current chat, image, video and audio models in the [XZSX AI catalog](https://xzsx.vv666.ai/api/pricing?utm_source=github&utm_medium=readme&utm_campaign=four_jobs_20261227), or start at [xzsx.vv666.ai](https://xzsx.vv666.ai/?utm_source=github&utm_medium=readme&utm_campaign=four_jobs_20261227).
+
+## Case Study: Dify + LiteLLM Real Integration Test
+
+> Disclosure: This is the operator's own test, not an independent evaluation.（运营方自有测试，非独立评测。）
+
+- Platform: Dify Cloud, using the official LiteLLM plugin, version 0.0.4
+- Proxy URL: `https://api.vv666.ai/v1`
+- Model: `gpt-5.5`
+- Prompt: "In one sentence, explain what LiteLLM does in Dify."
+- Full answer: "LiteLLM in Dify acts as a unified proxy that lets Dify access many different LLM providers through a single OpenAI-compatible API."
+- Recorded usage: the first batch comprised 4 charges totaling ⚡0.0135; including the recorded run, the cumulative total was 6 charges totaling ⚡0.033.
+
+This test does not claim complete streaming support, compatibility with all models, or high-concurrency performance.（不宣称完整流式、全部模型兼容或高并发。）
+
+**200+ AI models. One API key. One balance. Pay as you go.** [Try XZSX AI](https://xzsx.vv666.ai/?utm_source=github&utm_medium=readme&utm_campaign=dify_litellm_20261228)
