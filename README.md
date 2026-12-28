@@ -90,3 +90,18 @@ Watch a short English-language AI manju demo made with video models available th
 
 ▶️ [Watch / download the manju English demo video](assets/manju-english-final.mp4)
 
+
+## Case Study: From One Product Photo to a Cinematic Ad
+
+> **Disclosure:** This case is published by the XZSX AI operator team. It documents our own example (`1076`, an insulated tumbler / thermos cup video) and links to our service; it is not an independent review.
+
+▶️ [Watch the finished vertical ad on YouTube Shorts](https://youtube.com/shorts/0iI7BQmaDus) — “Hot Coffee, Cold Commute? This Insulated Tumbler Keeps Up”.
+
+The idea is simple: start from one clear product photo, keep the product recognizable in every scene, and build a short cinematic story around a real use moment — here, hot coffee on a cold commute. A reusable workflow is:
+
+1. **Lock the product identity first.** Use a clean hero photo and write down the non-negotiables: silhouette, lid, color, logo placement and proportions. Check every generated frame against that list.
+2. **Storyboard before generating.** Plan a hook, one or two use scenes, a close-up detail shot and an end card. Vertical 9:16 framing leaves room for captions and platform UI.
+3. **Generate scenes, then edit.** Create image/video variations through one API key and one balance, select the takes that preserve the product, and assemble them with captions and sound in your editor.
+4. **Review claims like an advertiser.** Do not state temperature-retention hours, leak-proof performance, materials or prices unless the product specification supports them. This chapter makes no claim about generation time, cost, model used or conversion results.
+
+Browse current chat, image, video and audio models in the [XZSX AI catalog](https://xzsx.vv666.ai/api/pricing?utm_source=github&utm_medium=readme&utm_campaign=four_jobs_20261227), or start at [xzsx.vv666.ai](https://xzsx.vv666.ai/?utm_source=github&utm_medium=readme&utm_campaign=four_jobs_20261227).
