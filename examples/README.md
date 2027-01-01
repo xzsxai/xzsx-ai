@@ -43,3 +43,13 @@ python examples/python_chat.py "Hello" --model gpt-5.5
 ## 计费说明
 
 一个 API Key、一个余额，即可调用 200+ 模型，并按实际使用扣费。
+
+## 查询可用模型
+
+设置好 `XZSX_API_KEY` 后，在仓库根目录运行：
+
+```bash
+python examples/list_models.py
+```
+
+[`list_models.py`](list_models.py) 仅使用 Python 标准库，会请求 `GET https://api.vv666.ai/v1/models`，打印模型 ID 列表和总数；请求失败时打印 HTTP 状态和响应摘要。该程序仅查询模型，不生成内容。
